@@ -11,4 +11,4 @@
 ---
 
 - [📦 Repositorio de documentación](https://github.com/Lichundead/SaludYa-Documentacion)
-- [💻 Repositorio del código](https://github.com/Lichundead/saludYaCICD)
+- [💻 Repositorio del código](https://github.com/Alejandro-OrtizG/saludYaCICD)
