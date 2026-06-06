@@ -8,12 +8,12 @@ Esta Wiki complementa el [repositorio de documentación](https://github.com/Lich
 
 | Página                                                | Descripción                                                       |
 | ----------------------------------------------------- | ----------------------------------------------------------------- |
-| [🚀 Instalación y Ejecución](Instalacion-y-Ejecucion) | Requisitos, instalación y cómo levantar el proyecto en local      |
+| [🚀 Instalación y Ejecución](Instalación-y-Ejecución) | Requisitos, instalación y cómo levantar el proyecto en local      |
 | [🏗️ Arquitectura](Arquitectura)                       | Modelo cliente–servidor, diagramas C4 y decisiones técnicas (ADR) |
 | [🗄️ Modelo de Base de Datos](Modelo-de-Base-de-Datos) | Entidades, esquema relacional y diagrama ER                       |
-| [📡 Documentación de la API](Documentacion-de-la-API) | Endpoints REST, parámetros y respuestas                           |
+| [📡 Documentación de la API](Documentación-de-la-API) | Endpoints REST, parámetros y respuestas                           |
 | [⚙️ Despliegue y CI/CD](Despliegue-y-CICD)            | Pipeline de GitHub Actions y despliegue en Vercel/Render          |
-| [👥 Metodología y Equipo](Metodologia-y-Equipo)       | SCRUM, roles, sprints y herramientas de trabajo                   |
+| [👥 Metodología y Equipo](Metodología-y-Equipo)       | SCRUM, roles, sprints y herramientas de trabajo                   |
 
 ## Enlaces rápidos
 
